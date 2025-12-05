@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colecciones · Bonaire Arte & Larimar</title>
+<meta name="description" content="Descubre cuadros caribeños, artesanía de Bonaire y joyas de larimar.">
+<link rel="stylesheet" href="./assets/css/styles.css">
+</head><body>
+<header></header>
+<div class="wrapper">
+  <h2>Colecciones curadas</h2>
+  <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin:.8rem 0">
+    <button class="chip active" data-filter-cat="Todos">Todo</button>
+    <button class="chip" data-filter-cat="Cuadros Caribeños">Cuadros Caribeños</button>
+    <button class="chip" data-filter-cat="Artesanía de Bonaire">Artesanía de Bonaire</button>
+    <button class="chip" data-filter-cat="Joyas de Larimar">Joyas de Larimar</button>
+    <input id="search" class="input" placeholder="Buscar por nombre, material o palabra clave…" style="flex:1;min-width:220px">
+  </div>
+  <div style="margin:.4rem 0;color:#6b7280"><strong id="count">0</strong> piezas encontradas</div>
+  <div id="grid" class="grid"></div>
+</div>
+<script type="module" src="./assets/js/list.js"></script>
+</body></html>
