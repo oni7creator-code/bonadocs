@@ -1,0 +1,57 @@
+[
+  {
+    "id": "art-001",
+    "title": "Atardecer en Klein Bonaire",
+    "category": "Cuadros Caribeños",
+    "price": 180,
+    "stock": 3,
+    "materials": "Acrílico sobre lienzo · 40x50 cm",
+    "description": "Pinceladas cálidas inspiradas en la luz coralina de Bonaire.",
+    "tags": [
+      "acuarela",
+      "mar",
+      "puesta de sol"
+    ],
+    "images": [
+      "https://picsum.photos/seed/klein-1/900/675",
+      "https://picsum.photos/seed/klein-2/900/675",
+      "https://picsum.photos/seed/klein-3/900/675"
+    ]
+  },
+  {
+    "id": "craft-101",
+    "title": "Cesta de palma chichituna",
+    "category": "Artesanía de Bonaire",
+    "price": 48,
+    "stock": 8,
+    "materials": "Fibra natural trenzada a mano",
+    "description": "Artesanía local para decorar o almacenar con estilo.",
+    "tags": [
+      "eco",
+      "hecho a mano"
+    ],
+    "images": [
+      "https://picsum.photos/seed/basket-1/900/675",
+      "https://picsum.photos/seed/basket-2/900/675"
+    ]
+  },
+  {
+    "id": "jewel-301",
+    "title": "Colgante de Larimar y plata 925",
+    "category": "Joyas de Larimar",
+    "price": 95,
+    "stock": 0,
+    "materials": "Larimar natural · Plata 925",
+    "description": "Azules del Caribe en una pieza única.",
+    "tags": [
+      "plata",
+      "larimar",
+      "joyería"
+    ],
+    "images": [
+      "https://picsum.photos/seed/larimar-1/900/675",
+      "https://picsum.photos/seed/larimar-2/900/675",
+      "https://picsum.photos/seed/larimar-3/900/675"
+    ]
+  }
+]

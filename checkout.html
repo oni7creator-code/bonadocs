@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout · Bonaire Arte & Larimar</title>
+<meta name="description" content="Completa tus datos y selecciona el envío para finalizar tu pedido.">
+<link rel="stylesheet" href="./assets/css/styles.css">
+</head><body>
+<header></header>
+<div class="wrapper">
+  <section id="checkout" class="checkout-grid">
+    <form id="ck-form" class="card" novalidate>
+      <h3>Datos de envío</h3>
+      <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem .8rem">
+        <input id="ck-nombre" class="input" placeholder="Nombre completo" required>
+        <input id="ck-email" class="input" type="email" placeholder="Correo electrónico" required>
+        <input id="ck-telefono" class="input" placeholder="Teléfono" required>
+        <input id="ck-direccion" class="input" placeholder="Dirección" required>
+        <input id="ck-ciudad" class="input" placeholder="Ciudad / País" required>
+        <input id="ck-postal" class="input" placeholder="Código postal" required>
+      </div>
+      <h3 style="margin-top:1rem">Método de envío</h3>
+      <label><input type="radio" name="shipping" value="0"> Recogida en Kralendijk (Gratis)</label><br>
+      <label><input type="radio" name="shipping" value="12"> Envío Caribe (12 USD)</label><br>
+      <label><input type="radio" name="shipping" value="25"> Envío internacional (25 USD)</label><br>
+      <label><input type="radio" name="shipping" value="45"> Express internacional (45 USD)</label>
+      <button class="btn-cta" style="width:100%;margin-top:1rem">Continuar a pago (pendiente Banco Caribe)</button>
+    </form>
+
+    <aside class="card">
+      <h3>Resumen</h3>
+      <div id="cart-inline"></div>
+      <ul id="summary-list" class="summary-list"></ul>
+      <div style="border-top:1px dashed rgba(148,163,184,.7);padding-top:.5rem;display:grid;gap:.2rem;font-size:.9rem">
+        <div style="display:flex;justify-content:space-between"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Envío</span><strong id="shipping">$0.00</strong></div>
+        <div style="display:flex;justify-content:space-between;font-weight:700"><span>Total</span><strong id="total">$0.00</strong></div>
+      </div>
+    </aside>
+  </section>
+
+  <section id="conf" hidden class="card" style="margin-top:1.2rem">
+    <h3>¡Gracias por tu pedido!</h3>
+    <p><strong>Número de pedido:</strong> <span id="conf-id"></span></p>
+    <p><strong>Total:</strong> <span id="conf-total"></span></p>
+    <p>Estado: Pago pendiente (recibirás enlace seguro de Banco Caribe).</p>
+    <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+      <a class="btn-ghost" href="./">Volver a la tienda</a>
+      <button class="btn-cta" onclick="window.print()">Descargar comprobante</button>
+    </div>
+  </section>
+</div>
+<script type="module" src="./assets/js/checkout.js"></script>
+</body></html>
